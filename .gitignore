@@ -243,3 +243,12 @@ docs/_build/
 
 # oat-postcard session triage file (local mail notes, not project state)
 /TODO.md
+
+# Local Graphify artifacts
+**/graphify-out/
+.claude/settings.json.bak
+
+# Share Graphify setup while retaining local Claude state exclusions
+!.claude/CLAUDE.md
+!.claude/settings.json
+.claude/settings.json.graphify-bak
