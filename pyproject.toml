@@ -62,7 +62,7 @@ dev = [
     "pytest-timeout==2.4.0",
     "pytest-xdist==3.8.0",
     "ruff==0.17.6",
-    "types-pyyaml==6.0.12.20261113",
+    "types-pyyaml==6.0.12.20261122",
 ]
 
 [project.urls]
