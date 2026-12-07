@@ -18,4 +18,4 @@ rust-version = "1.77"
 # Supply-chain hardening: exact `=` version pins matched to Cargo.lock, built
 # with `cargo build --locked`. Do not loosen to caret ranges.
 [target.'cfg(target_os = "windows")'.dependencies]
-windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_System_Threading"] }
+windows-sys = { version = "=0.101.0", features = ["Win32_Foundation", "Win32_System_Threading"] }
