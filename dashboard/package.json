@@ -14,17 +14,17 @@
     "build:lib": "vite build --mode lib && tsc -p tsconfig.lib.json"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
-    "@types/react": "19.3.3",
+    "@playwright/test": "1.66.1",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
-    "jsdom": "31.2.0",
+    "jsdom": "31.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
-    "ws": "8.23.2"
+    "ws": "8.23.3"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
